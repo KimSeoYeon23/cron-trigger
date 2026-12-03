@@ -142,11 +142,11 @@ const handleScheduled = async (event, env) => {
   const cron = event.cron;
   if (cron === "0 */2 * * *") {
     await dispatchWorkflow(env, GEEKNEWS_REPO, "digest.yml");
-  } else if (cron === "37 22 * * 3") {
+  } else if (cron === "37 22 * * WED") {
     await dispatchWorkflow(env, LOTTO_REPO, "buy-lotto.yml");
-  } else if (cron === "0 13 * * 4") {
+  } else if (cron === "0 13 * * THU") {
     await dispatchWorkflow(env, LOTTO_REPO, "fetch-stats.yml", { target: "pension" });
-  } else if (cron === "30 12 * * 6") {
+  } else if (cron === "30 12 * * SAT") {
     await dispatchWorkflow(env, LOTTO_REPO, "fetch-stats.yml", { target: "all" });
   } else if (cron === "35 * * * *") {
     await runWatchdog(env, new Date(event.scheduledTime || Date.now()));

@@ -4,9 +4,9 @@ Mac이 꺼져 있어도 GitHub Actions `workflow_dispatch`를 정시에 호출�
 
 ## 스케줄 (UTC → KST)
 - `0 */2 * * *` → 매일 2시간마다 (09:00 KST 포함) `geeknews-digest` `digest.yml` 실행
-- `37 22 * * 3` → 매주 목요일 07:37 KST `lottery-generator` `buy-lotto.yml` 실행
-- `0 13 * * 4` → 매주 목요일 22:00 KST `lottery-generator` `fetch-stats.yml` (`target: pension`) 실행
-- `30 12 * * 6` → 매주 토요일 21:30 KST `lottery-generator` `fetch-stats.yml` (`target: all`) 실행
+- `37 22 * * WED` → 매주 목요일 07:37 KST `lottery-generator` `buy-lotto.yml` 실행
+- `0 13 * * THU` → 매주 목요일 22:00 KST `lottery-generator` `fetch-stats.yml` (`target: pension`) 실행
+- `30 12 * * SAT` → 매주 토요일 21:30 KST `lottery-generator` `fetch-stats.yml` (`target: all`) 실행
 - `35 * * * *` → 매시간 :35 클라우드 워치독 (실행 누락 시 Discord 에러 채널 경보)
 
 ## 배포 3단계
